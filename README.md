@@ -25,16 +25,17 @@ I examined key man page headers like NAME, SYNOPSIS, DESCRIPTION, and OPTIONS.
 
 ## Screenshots
 ### EC2 Instance Running
-![EC2 instance running](images/ec2-instance-running.png)
+<img width="1904" height="893" alt="Screenshot (45)" src="https://github.com/user-attachments/assets/c41f8ec2-4842-4a5e-81e3-b075c1c64341" />
 
 ### SSH Connection
-![SSH connection](images/ssh-connection.png)
+<img width="952" height="569" alt="Screenshot (47)" src="https://github.com/user-attachments/assets/7365dc35-c817-44c4-9e94-230df657d251" />
 
 ### Exploring the man pages
-![man man](images/man-man.png)
+<img width="956" height="1012" alt="Screenshot (46)" src="https://github.com/user-attachments/assets/7597c05e-1c86-4eb2-a1db-c9c4ec83236e" />
 
 ### man ls Example
-![man ls](images/man-ls.png)
+<img width="949" height="998" alt="Screenshot (48)" src="https://github.com/user-attachments/assets/ac70ad28-a9de-4cc9-9f77-62504ad5971c" />
+
 ## Key Learnings
 The man command is an essential reference tool for learning command usage and syntax.
 
